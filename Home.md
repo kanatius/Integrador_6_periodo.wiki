@@ -1,4 +1,4 @@
-# Bem-vindo a nossa wiki!
+# Bem-vindo a wiki do projeto Aluga Aqui!
 &nbsp;
 ## Idealizadores
 [Maria Jakeline Freitas da Silva](https://github.com/jakeline-freitas)
