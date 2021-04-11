@@ -1,8 +1,8 @@
 # Bem-vindo a nossa wiki!
 ## Idealizadores
-[Maria Jakeline Freitas da Silva](https://github.com/jakeline-freitas)&nbsp
+[Maria Jakeline Freitas da Silva](https://github.com/jakeline-freitas)
 [Natan Almeida de Lima](https://github.com/kanatius)
-
+---
 ## Menu
 
 ## Descrição do Produto
