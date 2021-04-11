@@ -1,6 +1,6 @@
 # Bem-vindo a nossa wiki!
 ## Idealizadores
-[Maria Jakeline Freitas da Silva](https://github.com/jakeline-freitas)
+[Maria Jakeline Freitas da Silva](https://github.com/jakeline-freitas)&nbsp
 [Natan Almeida de Lima](https://github.com/kanatius)
 
 ## Menu
@@ -12,22 +12,22 @@ O projeto consiste em uma aplicação web para a disponibilização de informaç
 ## Tecnologias
 
 ### Front-end:
-* •	HTML (HyperText Markup Language);
-* •	CSS (Cascading Style Sheets);
-* •	JavaScript (Linguagem de Programação);
-* •	Sass - Syntactically Awesome Style Sheets (pré-processador CSS);
-* •	JQuery (Biblioteca JavaScrict);
-* •	ReactJS (Framework JavaScript para aplicações single page (de página única);
-* •	Motor de modelos (templates) jinja – para a inserção de dados nos dinâmicos nas páginas.
+* 	HTML (HyperText Markup Language);
+* 	CSS (Cascading Style Sheets);
+* 	JavaScript (Linguagem de Programação);
+* 	Sass - Syntactically Awesome Style Sheets (pré-processador CSS);
+* 	JQuery (Biblioteca JavaScrict);
+* 	ReactJS (Framework JavaScript para aplicações single page (de página única);
+* 	Motor de modelos (templates) jinja – para a inserção de dados nos dinâmicos nas páginas.
 
 ### Back-end:
-* •	Framework Django – Para criação do Sistema;
-* •	Django REST framework – Para disponibilização de serviços de API;
-* •	PostgreSQL – Para armazenamento dos dados;
+* 	Framework Django – Para criação do Sistema;
+* 	Django REST framework – Para disponibilização de serviços de API;
+* 	PostgreSQL – Para armazenamento dos dados;
 
 ## Ferramentas:
-* •	Visual Studio Code e Pycharm – Para desenvolvimento da aplicação;
-* •	PgAdmin – Para consultas e gerenciamento do banco de dados;
+* 	Visual Studio Code e Pycharm – Para desenvolvimento da aplicação;
+* 	PgAdmin – Para consultas e gerenciamento do banco de dados;
 
 
 
