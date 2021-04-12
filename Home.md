@@ -37,6 +37,6 @@ O projeto consiste em uma aplicação web para a disponibilização de informaç
 * 	PgAdmin – Para consultas e gerenciamento do banco de dados;
 
 ## Diagrama de Caso de Uso
-![image](Integrador_6_periodo/documentação/Imagens/Diagrama de Casos de uso.jpg = 250x250)
+![image](documentação/Imagens/Diagrama de Casos de uso.jpg = 250x250)
 
 
