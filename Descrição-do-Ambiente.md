@@ -7,7 +7,7 @@ Certifique-se que tenha essas versões ou superior instaladas em sua máquina pa
 
 **Django:** 3.1.7
 
-## Instalando o Django
+## Instalando o Django #092E20
 
 ```
 pip install Django==3.1.0
