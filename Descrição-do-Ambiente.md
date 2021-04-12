@@ -1,4 +1,4 @@
-## <i class="fa fa-gear fa-spin fa-2x" style="color: firebrick"></i> Versões dos projetos
+## :gear: Versões dos projetos
 Certifique-se que tenha essas versões ou superior instaladas em sua máquina para o uso das funcionalidades.
 
 [**Python:** 3.9.0](https://www.python.org/downloads/release/python-390/)
