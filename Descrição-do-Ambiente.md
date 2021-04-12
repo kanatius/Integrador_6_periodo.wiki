@@ -3,14 +3,13 @@ Certifique-se que tenha essas versões ou superior instaladas em sua máquina pa
 
 [**Python:** 3.9.0](https://www.python.org/downloads/release/python-390/)
 
-**Django:** 3.1.7
+[**PostgreSQL:**](https://www.postgresql.org/download/)
 
-**PostgreSQL:**
+**Django:** 3.1.7
 
 ## Instalando o Django
 
 ```
 pip install Django==3.1.0
-
 ```
 
