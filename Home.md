@@ -7,7 +7,7 @@
 
 ***
 
-## Menu
+## Links
 [Ambiente de Desenvolvimento](https://github.com/kanatius/Integrador_6_periodo/wiki/Descri%C3%A7%C3%A3o-do-Ambiente)
 
 [Documentação](https://github.com/kanatius/Integrador_6_periodo/tree/master/documenta%C3%A7%C3%A3o/docx)
