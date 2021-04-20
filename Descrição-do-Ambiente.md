@@ -17,10 +17,12 @@ pip install Django==3.1.0
 ---
 Esse passo a passo, ira te ensinar a clonar esse projeto em sua maquina através do Git bash.
 Para iniciar copie a URL do projeto como é mostrado na foto a baixo.
+
 ![alt text](http://url/to/img.png)
 
 Em seguida abra o Git bash e entre na página que você deseja clonar o projeto, como mostra na imagem a seguir.
 Comando para clonar: **git clone** seguido do link do projeto
+
 ![alt text](http://url/to/img.png)
 
 Pronto, o projeto já esta em sua máquina!
@@ -33,8 +35,9 @@ Abra-o no editor de código desejado, e antes de qualquer coisa crie uma maquina
 ```
 Comando para criar > python -m venv venv
 ```
-
+```
 Para ativar a maquina virtual > venv/Scripts/activate
+```
 
 ## Instale as Dependência(Bibliotecas do projeto)
 ```
@@ -43,6 +46,7 @@ Comando: pip install -r requirements.txt
 
 ## Criar migrate(Tabelas no Banco de Dados)
 _Obs: Crie um banco de dados antes de criar as migrates_
+
 **Comandos**
 ```
 Para criar as migrations > python manage.py makemigrations
