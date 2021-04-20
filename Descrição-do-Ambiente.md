@@ -21,7 +21,9 @@ Para iniciar copie a URL do projeto como é mostrado na foto a baixo.
 ![copy url repositorio](https://github.com/kanatius/Integrador_6_periodo/blob/c0bacc6423d02c9ad5143f9febff63356b1c5c59/documenta%C3%A7%C3%A3o/Imagens/Wiki/copy-cod.png)
 
 Em seguida abra o Git bash e entre na página que você deseja clonar o projeto, como mostra na imagem a seguir.
+```
 Comando para clonar: **git clone** seguido do link do projeto
+```
 
 ![git bash](https://github.com/kanatius/Integrador_6_periodo/blob/c0bacc6423d02c9ad5143f9febff63356b1c5c59/documenta%C3%A7%C3%A3o/Imagens/Wiki/clone-gitbash.png)
 
