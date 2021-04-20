@@ -22,7 +22,7 @@ Para iniciar copie a URL do projeto como é mostrado na foto a baixo.
 
 Em seguida abra o Git bash e entre na página que você deseja clonar o projeto, como mostra na imagem a seguir.
 ```
-**Comando para clonar:** git clone _seguido do link do projeto_
+Comando para clonar: git clone seguido do link do projeto
 
 ```
 
