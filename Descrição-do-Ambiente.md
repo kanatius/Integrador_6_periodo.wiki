@@ -30,16 +30,24 @@ Abra-o no editor de código desejado, e antes de qualquer coisa crie uma maquina
 
 ## Criar maquina virtual no projeto
 **Windows**
+```
 Comando para criar > python -m venv venv
+```
 
 Para ativar a maquina virtual > venv/Scripts/activate
 
 ## Instale as Dependência(Bibliotecas do projeto)
+```
 Comando: pip install -r requirements.txt
+```
 
 ## Criar migrate(Tabelas no Banco de Dados)
 _Obs: Crie um banco de dados antes de criar as migrates_
 **Comandos**
+```
 Para criar as migrations > python manage.py makemigrations
+```
+```
 Para aplicar as migrations > python manage.py migrate
+```
 
